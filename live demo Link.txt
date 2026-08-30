@@ -1,0 +1,12 @@
+﻿Project Name : Alternative Credit Scoring System for Unbanked People
+
+
+Team No : 55
+
+
+Team Member : M Farhan , Annum Nisar , Sheeraz Ahmad  Ansari, Abrish Rizwan
+
+
+
+
+https://alternative-credit-scoring-system-baphvbomgscmcupv8jjz2t.streamlit.app/
